@@ -251,7 +251,7 @@ func NewHumaAPI(cfg *config.Config, registry service.RegistryService, mux *http.
 				"default-src 'self'; "+
 					"script-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com; "+
 					"style-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com; "+
-					"img-src 'self' data:; "+
+					"img-src 'self' data: https:; "+
 					"connect-src *; "+
 					"frame-ancestors 'none'; "+
 					"base-uri 'self'; "+
